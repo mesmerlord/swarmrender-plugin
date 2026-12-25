@@ -1,0 +1,51 @@
+{
+  "name": "swarmrender",
+  "version": "0.1.0",
+  "description": "Render 3D scenes on many GPUs at once with SwarmRender: skills and the MCP server. Check a scene, preview it, get a price, approve it, and get an MP4 or frames back. Nothing is spent without your yes.",
+  "author": {
+    "name": "Mesmer s.r.o.",
+    "email": "support@swarmrender.com",
+    "url": "https://swarmrender.com"
+  },
+  "homepage": "https://swarmrender.com/docs",
+  "repository": "https://github.com/mesmerlord/swarmrender-plugin",
+  "license": "MIT",
+  "keywords": [
+    "blender",
+    "cycles",
+    "render",
+    "render-farm",
+    "gpu-rendering",
+    "3d",
+    "animation",
+    "usd",
+    "gltf",
+    "mcp",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "SwarmRender",
+    "shortDescription": "Render 3D scenes on many GPUs",
+    "longDescription": "Four skills: render any scene from upload to finished film, make a short film from an idea, render your own .blend without changing it, and make many versions of an ad under one budget. They use SwarmRender's hosted MCP server and its command line tool. Sign in through the browser with codex mcp login swarmrender; there's no key to paste. Checking, previewing and pricing a scene are free, and a render only starts after you agree to its price.",
+    "developerName": "Mesmer s.r.o.",
+    "category": "Design",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://swarmrender.com",
+    "privacyPolicyURL": "https://swarmrender.com/privacy",
+    "termsOfServiceURL": "https://swarmrender.com/terms",
+    "defaultPrompt": [
+      "What would it cost to render scene.blend?",
+      "Make a 9-second film of a chess king falling.",
+      "Render this ad in five colours, for at most 5,000 credits."
+    ],
+    "brandColor": "#0C0D0E",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/icon.png"
+  }
+}

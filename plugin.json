@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "swarmrender",
+  "version": "0.1.0",
+  "description": "Render 3D scenes on many GPUs at once with SwarmRender: skills and the MCP server. Check a scene, preview it, get a price, approve it, and get an MP4 or frames back. Nothing is spent without your yes.",
+  "author": {
+    "name": "Mesmer s.r.o.",
+    "email": "support@swarmrender.com",
+    "url": "https://swarmrender.com"
+  },
+  "homepage": "https://swarmrender.com/docs",
+  "repository": "https://github.com/mesmerlord/swarmrender-plugin",
+  "license": "MIT",
+  "keywords": [
+    "blender",
+    "cycles",
+    "render",
+    "render-farm",
+    "gpu-rendering",
+    "3d",
+    "animation",
+    "usd",
+    "gltf",
+    "mcp",
+    "agent-skills"
+  ]
+}
