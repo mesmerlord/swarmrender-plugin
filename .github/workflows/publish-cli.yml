@@ -1,0 +1,19 @@
+# Puts a CLI package from this repository's releases on npm. npm trusts this file by name: no token is kept anywhere.
+name: Publish CLI
+on:
+  workflow_dispatch:
+    inputs:
+      version: { description: "As in the release cli-v<version>", required: true }
+      sha256: { description: "Of its swarmrender-<version>.tgz", required: true }
+permissions: { contents: read, id-token: write }
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-node@v4
+        with: { node-version: 24, registry-url: "https://registry.npmjs.org" }
+      - run: npm install -g npm@11
+      - run: gh release download "cli-v$VERSION" -R "$GITHUB_REPOSITORY" -p "swarmrender-$VERSION.tgz" && echo "$SHA256  swarmrender-$VERSION.tgz" | sha256sum -c
+        env: { GH_TOKEN: "${{ github.token }}", VERSION: "${{ inputs.version }}", SHA256: "${{ inputs.sha256 }}" }
+      - run: npm publish "./swarmrender-$VERSION.tgz" --access public
+        env: { VERSION: "${{ inputs.version }}" }

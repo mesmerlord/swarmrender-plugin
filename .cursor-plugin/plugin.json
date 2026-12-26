@@ -1,6 +1,6 @@
 {
   "name": "swarmrender",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Render 3D scenes on many GPUs at once with SwarmRender: skills and the MCP server. Check a scene, preview it, get a price, approve it, and get an MP4 or frames back. Nothing is spent without your yes.",
   "author": {
     "name": "Mesmer s.r.o.",
